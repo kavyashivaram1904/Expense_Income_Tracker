@@ -51,6 +51,9 @@ AI tools were used for guidance, understanding concepts, debugging and improving
 ## Author
 Individual Academic Project – Income & Expense Tracker
 
+##demo
+https://kavyashivaram1904.github.io/Expense_Income_Tracker/
+
 ## Screenshots
 
 ### Dashboard
